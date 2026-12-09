@@ -21,4 +21,25 @@ Added to this I also set up the repository today.
 ![Desmos IMG](https://cdn.hackclub.com/01a256e1-a394-7be8-92ee-c3d67f9c008e/IMG20261208203802.jpg)
 ![Notebook IMG](https://cdn.hackclub.com/01a256aa-abaf-7542-8e15-3ab642ed8431/IMG_20261208_223810.jpg)
 
-**Total time spent: 1.5 hours**
+**Total time spent : 1.5 hours**
+
+---
+
+# 12/09/2026: Notebook designing the body
+
+_Time spent: 1.2h_
+
+What I worked on today was deciding how will my drone achieve the exact Mission requirements I defined earlier. I am reluctant to start any real work until I have an idea as for what I am doing, this project doesn't have the liberty of making mistakes such as my previous one and I would be incorporating a lot of mechanical systems with strict weight budget, So I'll need to ensure I have an idea of what I'm doing or it'll be a very expensive whole through my pocket. So what i did today was define the strcture and design of the drone. 
+
+The basic idea is that it will morph by bending it's main flight wings in the direction of the bow while opening it's tail to extend back and reveal 2 smaller arms with small propellers to give it a quadcopter control. This will be in **Hover mode**, the other one being the **Cruise mode**. I plan to keep the COG centred in the same place by the cancelling out the weight distribution by the opposite motion of tail and wings. But the first problems I face is that any arm and motors stored in the tail would be significantly shorter and lever arm and strength than the primary front motors to prevent making it tail heavy. I might need to dynamically move the whole tail propulsion system during the tail split, just so the COG remains relatively centred during flight. Furthermore I would need to keep the COG significantly closer to the front motors so the back ones retain some authority in balancing the aircraft. I will also design the drone in 3 separate layers , the skin, which would be incredibly thin to save weight, the skin support structure, which would be modular cage with the sole purpose of supporting the skin itself from bending during heavy loads and acting as a crumple zone for the main skeleton, which would be the main frame that houses the battery and electronics and DOES NOT dynamically morph like the other parts (mostly). Also to shed weight I might need to use a single nacelle-servo, which would limit me in yaw authority during hover, or I can ofc choose dual motor setup which allows differential vector setup for more efficient and authorotative yaw control. I have still not decided what I will do with the landing gear and cargo bay. another thing for the wings I might need to add an additional structural support bar to support the wings and also assist as a guidance bar with only 1 DOF (roation about Y axis); this should prevent the wings from bending too much and burning the linear actuator from friction during transition, this is because the linear actuator will be heavy, and hence will manage the whole transition deal itself and alone.
+
+Another hypothetical design I had considered was using a single mlinear actuator motor with threaded core to control various things by adding a lightweight gearbox and clutch system. I will look into thi system and might asve it for a future build.
+
+![NB IMG 1](https://cdn.hackclub.com/01a25be8-579c-7cd1-b422-54be0a4c43d2/IMG20261209231248.jpg)
+![NB IMG 2](https://cdn.hackclub.com/01a25be8-54a8-79e3-9781-742aebe201aa/IMG20261209231300.jpg)
+
+(Sorry for the rought diagram, I was using my brain and phone for most parts lol)
+
+**Total time spent : 1.2 hours**
+
+---
