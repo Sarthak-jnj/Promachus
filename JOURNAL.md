@@ -43,3 +43,11 @@ Another hypothetical design I had considered was using a single mlinear actuator
 **Total time spent : 1.2 hours**
 
 ---
+
+# 12/10/2026: MARKET SEARCH TIME
+
+_Time spent: 1.3h_
+
+-Just give me 15 minutes my parents are calling me bruh-
+
+**Total time spent : 1.3 hours**
