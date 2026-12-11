@@ -48,6 +48,12 @@ Another hypothetical design I had considered was using a single mlinear actuator
 
 _Time spent: 1.3h_
 
--Just give me 15 minutes my parents are calling me bruh-
+Well so today's day I spent majorly oonline trying to find some parts. While I know I haven't even designed the drone itself so far, I went ahead a selected a few parts like the servo motors and Linear actuator, since I can roughly estimate the weight and build my design according to these, Knowing the weight constraints I tried to acrifice a little pushing force on the actuator while ensuring I still have enough overhead and also found as light as possible servo motors and main engine motors. Also had to ensure the main motors are efficient and light due to the 1.5 kg weight budget. I might need to change some things If i run into weight trouble, but this gives me an estimate dimensions of the parts.
+
+So what I did was drop an N20-M4 x 55 12V 200RPM Coarse and Long Reduction Motor in my cart for linear actuator (If I have the budget I will upgrade it to a proper actuator), and added a small Pro-Range OS90R 4.8V 1.3kg.cm Analog Servo Motor for the cargo bay door, 2 bigger metal geared TowerPro MG995 Metal Gear Servo Motor (360° Continuous Rotation) for the main nacelles and would probably use GEPRC - SPEEDX2 2809 1280KV Motor that has a decent 3+ g/W efficiency, Tho I have chosen slighly overpowered parts, so I will absolutely tighten the constraints before actually bring in something.
+
+![Robu.in IMG 1](https://cdn.hackclub.com/01a26451-fb7d-7113-b042-2e975d2b9132/Screenshot%202026-12-11%20142515.png)
+![Robu.in IMG 2](https://cdn.hackclub.com/01a26451-fab3-7bf7-b213-c1bc51c6e06e/Screenshot%202026-12-11%20142503.png)
+![Robu.in IMG 3](https://cdn.hackclub.com/01a26451-fa0b-7b1a-8cb5-6569c23150a4/Screenshot%202026-12-11%20142436.png)
 
 **Total time spent : 1.3 hours**
