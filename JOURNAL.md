@@ -57,3 +57,17 @@ So what I did was drop an N20-M4 x 55 12V 200RPM Coarse and Long Reduction Motor
 ![Robu.in IMG 3](https://cdn.hackclub.com/01a26451-fa0b-7b1a-8cb5-6569c23150a4/Screenshot%202026-12-11%20142436.png)
 
 **Total time spent : 1.3 hours**
+
+# 12/11/2026: CAD Modelling for the fuselage
+
+_Time spent: 2h_
+
+Uhh yeah so I completely obliterated my time and still managed to just frustrate me. What I intended for the day is to start the CAD work and develop a little of the fuselage using one of the configurations I had earlier decided. The way I usually make the nose is by drawing it's crosssection In all three axes and using lost tool between two of these surfaces while using the third as a guide rail. But even in past attmepts I have tried, i always face the same issue. If i try to do it for half of the nose and then mirror it to the other side, The loft ends up not properly blending the nose , it just creates a verticle crease even if the splines are blended, because the portions that are far away from either surface is not restricted to be exactly flat with the rail. On the other hand doing it for the whole face makes a weird knot on one side always that turns the model microscopically up and around itself and prevents me from using any tool like shell at all, also might trouble a 3d printer so is useless. I tried watching some tutorials and tried different timeline or combinations of rails and faces, but to no avail it didn't give me any result. In the end I couldn't finish the nose at all. I think I'm gonna go back to drawing board for now.
+
+![Fusion IMG 1](https://cdn.hackclub.com/01a26a6d-be6c-7deb-9351-b5e29346be45/Screenshot%202026-12-12%20185117.png)
+![Fusion IMG 2](https://cdn.hackclub.com/01a26a6d-bf18-76d0-9e70-893a54f3f5cf/Screenshot%202026-12-12%20185222.png)
+![Fusion IMG 3](https://cdn.hackclub.com/01a26a6d-bfd9-785c-894d-e4cf681f7df9/Screenshot%202026-12-12%20185313.png)
+(This is the issue ^)
+![Fusion IMG 4](https://cdn.hackclub.com/01a26a6d-c091-713c-aa42-608ff6bcc02f/Screenshot%202026-12-12%20185327.png)
+
+**Total time spent : 2 hours**
