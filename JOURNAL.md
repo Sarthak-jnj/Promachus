@@ -71,3 +71,13 @@ Uhh yeah so I completely obliterated my time and still managed to just frustrate
 ![Fusion IMG 4](https://cdn.hackclub.com/01a26a6d-c091-713c-aa42-608ff6bcc02f/Screenshot%202026-12-12%20185327.png)
 
 **Total time spent : 2 hours**
+
+---
+
+# 12/12/2026: Back to the drawing board
+
+_Time spent: 1.3h_
+
+`Yeah lemme work on the text with my excillent english`
+
+**Total time spent : 1.3 hours**
