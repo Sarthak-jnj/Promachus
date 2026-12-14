@@ -81,3 +81,13 @@ _Time spent: 1.3h_
 `Yeah lemme work on the text with my excillent english`
 
 **Total time spent : 1.3 hours**
+
+---
+
+# 12/13/2026: Just a lil bit more Planning
+
+_Time spent: 1.6h_
+
+`Ok I'll just do Ts later it's too tedious 🫩`
+
+**Total time spent : 1.6 hours**
