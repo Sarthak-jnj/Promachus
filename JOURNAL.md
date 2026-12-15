@@ -91,3 +91,19 @@ _Time spent: 1.6h_
 `Ok I'll just do Ts later it's too tedious 🫩`
 
 **Total time spent : 1.6 hours**
+
+# 12/14/2026: Just a lil bit more Planning
+
+_Time spent: 2h_
+
+`Ok I'll just do Ts later it's too tedious 🫩`
+
+**Total time spent : 2 hours**
+
+# 12/15/2026: Just a lil bit more Planning
+
+_Time spent: 1.2h_
+
+`Ok I'll just do Ts later it's too tedious 🫩`
+
+**Total time spent : 1.2 hours**
