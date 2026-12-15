@@ -6,7 +6,7 @@ Description : A small scale custom built drone on ESP32 architecture. Ultra ligh
 Created at: 2026-11-17
 ---
 
-# 12/08/2026: Starting Promachus by defining the Project requirements 
+# Day 1: Starting Promachus by defining the Project requirements 
 
 _Time spent: 1.5h_
 
@@ -25,7 +25,7 @@ Added to this I also set up the repository today.
 
 ---
 
-# 12/09/2026: Notebook designing the body
+# Day 2: Notebook designing the body
 
 _Time spent: 1.2h_
 
@@ -44,7 +44,7 @@ Another hypothetical design I had considered was using a single mlinear actuator
 
 ---
 
-# 12/10/2026: MARKET SEARCH TIME
+# Day 3: MARKET SEARCH TIME
 
 _Time spent: 1.3h_
 
@@ -58,7 +58,7 @@ So what I did was drop an N20-M4 x 55 12V 200RPM Coarse and Long Reduction Motor
 
 **Total time spent : 1.3 hours**
 
-# 12/11/2026: CAD Modelling for the fuselage
+# Day 4: CAD Modelling for the fuselage
 
 _Time spent: 2h_
 
@@ -74,7 +74,7 @@ Uhh yeah so I completely obliterated my time and still managed to just frustrate
 
 ---
 
-# 12/12/2026: Back to the drawing board
+# Day 5: Back to the drawing board
 
 _Time spent: 1.3h_
 
@@ -84,7 +84,7 @@ _Time spent: 1.3h_
 
 ---
 
-# 12/13/2026: Just a lil bit more Planning
+# Day 6: Just a lil bit more Planning
 
 _Time spent: 1.6h_
 
@@ -92,7 +92,7 @@ _Time spent: 1.6h_
 
 **Total time spent : 1.6 hours**
 
-# 12/14/2026: Just a lil bit more Planning
+# Day 7: Just a lil bit more Planning
 
 _Time spent: 2h_
 
@@ -100,7 +100,7 @@ _Time spent: 2h_
 
 **Total time spent : 2 hours**
 
-# 12/15/2026: Just a lil bit more Planning
+# Day 8: Just a lil bit more Planning
 
 _Time spent: 1.2h_
 
