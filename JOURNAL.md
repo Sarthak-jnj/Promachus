@@ -92,6 +92,8 @@ _Time spent: 1.6h_
 
 **Total time spent : 1.6 hours**
 
+---
+
 # Day 7: I'll write on sunday
 
 _Time spent: 2h_
@@ -100,6 +102,8 @@ _Time spent: 2h_
 
 **Total time spent : 2 hours**
 
+---
+
 # Day 8: I'll write on sunday
 
 _Time spent: 1.2h_
@@ -107,3 +111,13 @@ _Time spent: 1.2h_
 `Ok I'll just do Ts later it's too tedious 🫩`
 
 **Total time spent : 1.2 hours**
+
+---
+
+# Day 9: I'll write on sunday
+
+_Time spent: 2.2h_
+
+`Ok I'll just do Ts later it's too tedious 🫩`
+
+**Total time spent : 2.2 hours**
