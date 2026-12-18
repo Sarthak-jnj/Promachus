@@ -131,3 +131,14 @@ _Time spent: 3h_
 `Ok I'll just do Ts later it's too tedious 🫩`
 
 **Total time spent : 3 hours**
+
+---
+
+
+# Day 11: I'll write on sunday
+
+_Time spent: 1.5h_
+
+`Ok I'll just do Ts later it's too tedious 🫩`
+
+**Total time spent : 1.5 hours**
